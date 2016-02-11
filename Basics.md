@@ -1,4 +1,4 @@
-* The add-on only works if at leas one private window or private tab is opened ("privacy-aware mode", "PA-Mode"). 
+* The add-on only works if at least one private window or private tab is opened ("privacy-aware mode", "PA-Mode"). 
 * When all private tabs/windows are closed, all settings changed by the add-on are undone and it won't do anything at all ("default mode", "D-Mode").
 * Exception: Config settings that only work after browser restart will be KEPT by the add-on, even  in "default mode". They will be set right after installation of the add-on.
 * All settings and functions of the add-on can be individually switched off using about_config settings starting with "extensions.jondofox.". Thereby, it is easy to help users display certain web pages that are not compatible with one or more of the settings or functions.
