@@ -13,4 +13,4 @@ https://addons.mozilla.org/de/firefox/addon/private-browsing-proxy/
 
 Consequences in code:
 * We need a central function that returns if at least on private window/tab is open. JonDoFox function may check the return value "live" and decide whether they should do something or not.
-* We need a background function to catch all "trigger events" when the user switched between PA-Mode and D-Mode. This function must sent or restore the config settings regarding the new mode.
+* We need a background function to catch all "trigger events" when the user switched between PA-Mode and D-Mode. This function must sent or restore the config settings regarding the new mode right in the second when the change is done.
