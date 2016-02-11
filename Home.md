@@ -1,1 +1,1 @@
-[[Basics]]
+[[Interaction with private mode]]
