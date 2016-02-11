@@ -5,7 +5,7 @@
 * Browser-settings may be so-called "hard-linked" to "extensions.jondofox."-settings. That means, the "extensions.jondofox."-setting has the very same name as the corresponding browser setting, e.g. "extensions.jondofox.font.blacklist.underline_offset" is hard-linked to "font.blacklist.underline_offset". 
  If a "hard-linked" "extensions.jondofox."-setting is changed in PA-Mode, the corresponding setting is immediately altered to the new value of the "extensions.jondofox."-setting.
 * In PA-Mode, if the user changes just a hard-linked browser-setting but not the corresponding "extensions.jondofox."-setting, he must get a security warning. Moreover: The user shall NOT be able to change hard-linked settings that need a browser restart without changing the corresponding "extensions.jondofox."-setting. That restriction is valid both in PA-Mode AND in D-Mode!
-* The personal user settings of "hard-linked" config-settings from D-Mode are fully restored after leaving the "privacy-aware" mode. For this purpose, their values are stored in config-settings starting with "extensions.jondofox.restore." Developers, note these special cases: browser crash/browser restart!
+* The personal user settings of "hard-linked" config-settings from D-Mode are fully restored after leaving the "privacy-aware" mode. For this purpose, their values are stored in config-settings starting with "extensions.jondofox.restore." 
 
 
 These principles where inspired by the following add-on:
@@ -14,3 +14,4 @@ https://addons.mozilla.org/de/firefox/addon/private-browsing-proxy/
 Consequences in code:
 * We need a central function that returns if at least on private window/tab is open. JonDoFox function may check the return value "live" and decide whether they should do something or not.
 * We need a background function to catch all "trigger events" when the user switched between PA-Mode and D-Mode. This function must sent or restore the config settings regarding the new mode right in the second when the change is done.
+* We maybe need to specifically handle special cases likebrowser crash/browser restart. It is important that the browser is always in the right state regarding the mode, and that the user does not loose his personal config settings from D-Mode!
