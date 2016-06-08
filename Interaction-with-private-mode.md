@@ -6,7 +6,7 @@
  If a shadow pref "extensions.jondofox."-setting is changed in PA-Mode, the corresponding config setting is immediately altered to the new value of the "extensions.jondofox."-setting.
 * In PA-Mode, if the user changes just a browser pref but not the corresponding shadow pref, he must get a security warning. Moreover: The user shall NOT be able to change browser prefs that need a browser restart without changing the corresponding shadow pref. That restriction is valid both in PA-Mode AND in D-Mode!
 * The original browser prefs from D-Mode are fully restored after leaving the "privacy-aware" mode. For this purpose, their values are stored in config-settings starting with "extensions.jondofox.restore." 
-* The PA-Mode shall also have an influence on the settings of other extensions, for example NoScript, a Cookie Manager and maybe other important security add-ons. These extensions will be bundled together with JonDoFox. That ensures that they are always installed together. 
+* The PA-Mode shall also have an influence on the settings of other extensions, for example NoScript, a Cookie Manager and maybe other important security add-ons. These extensions will be bundled together with JonDoFox. That ensures that they are always installed and can do their important work in the scope of JonDoFox.
 
 These principles where inspired by the following add-on:
 https://addons.mozilla.org/de/firefox/addon/private-browsing-proxy/
