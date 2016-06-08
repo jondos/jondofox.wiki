@@ -1,12 +1,12 @@
 * The add-on only works if at least one private window or private tab is opened ("privacy-aware mode", "PA-Mode"). 
 * When all private tabs/windows are closed ("default mode", "D-Mode"), all settings changed by the add-on are undone and it won't do anything at all (exceptions see below...).
-* Exception: Config settings that only work after browser restart will be KEPT by the add-on, even  in "default mode". They will be set right after installation of the add-on.
+* Exception: Config settings that only work after browser restart will be KEPT by the add-on, even  in D-Mode". They will be set right after installation of the add-on. These are called **fixed prefs** .
 * All settings and functions of the add-on can be individually switched off using about:config settings starting with "extensions.jondofox.". Thereby, it is easy to help users display certain web pages that are not compatible with one or more of the settings or functions.
 * Browser-settings may be "hard-linked" to "extensions.jondofox."-settings. That means, the "extensions.jondofox."-setting has the very same name as the corresponding browser setting, e.g. "extensions.jondofox.font.blacklist.underline_offset" is hard-linked to "font.blacklist.underline_offset". **We call that "shadow preference" or short: "shadow pref"**
  If a "hard-linked" "extensions.jondofox."-setting is changed in PA-Mode, the corresponding setting is immediately altered to the new value of the "extensions.jondofox."-setting.
 * In PA-Mode, if the user changes just a browser pref but not the corresponding shadow pref, he must get a security warning. Moreover: The user shall NOT be able to change browser prefs that need a browser restart without changing the corresponding shadow pref. That restriction is valid both in PA-Mode AND in D-Mode!
 * The original browser prefs from D-Mode are fully restored after leaving the "privacy-aware" mode. For this purpose, their values are stored in config-settings starting with "extensions.jondofox.restore." 
-* We also introduce so-called **fixed prefs** that require a brwoser restart to take effect. These settings are always active, also in D-Mode.
+
 
 
 These principles where inspired by the following add-on:
