@@ -19,7 +19,7 @@ font.blacklist.underline_offset : "" (fixed)
 font.name.sans-serif.x-western : "Liberation Sans" 
 font.name.serif.x-western : "Liberation Sans"
 
-## Restrict tab session history
+### Restrict tab session history
 browser.sessionhistory.max_entries : 2
 Prevents a website from recognizing how many pages a user has visited before in the current tab.
 
