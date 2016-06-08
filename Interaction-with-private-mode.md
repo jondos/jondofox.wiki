@@ -6,6 +6,7 @@
  If a "hard-linked" "extensions.jondofox."-setting is changed in PA-Mode, the corresponding setting is immediately altered to the new value of the "extensions.jondofox."-setting.
 * In PA-Mode, if the user changes just a browser pref but not the corresponding shadow pref, he must get a security warning. Moreover: The user shall NOT be able to change browser prefs that need a browser restart without changing the corresponding shadow pref. That restriction is valid both in PA-Mode AND in D-Mode!
 * The original browser prefs from D-Mode are fully restored after leaving the "privacy-aware" mode. For this purpose, their values are stored in config-settings starting with "extensions.jondofox.restore." 
+* We also introduce so-called **fixed prefs** that require a brwoser restart to take effect. These settings are always active, also in D-Mode-
 
 
 These principles where inspired by the following add-on:
