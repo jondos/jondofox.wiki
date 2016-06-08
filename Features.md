@@ -1,17 +1,19 @@
-## Already implemented
+## Major features
 
 ### Authentication ID protection
 * Prevents that 3rd party sites may use Basic Authentication headers to track a user over different website domains.
 
-## Planned next
+## Config settings
+
+### Disable SSL session identifier
+security.ssl.disable_session_identifiers : true (fixed)
+* Prevents the user to be recognized by the same (first or third-party) page on later visits using an already established SSL connection. 
+
+### Prevent font recognition
+browser.display.use_document_fonts : 0
+font.blacklist.underline_offset : "" (fixed)
+font.name.sans-serif.x-western : "Liberation Sans" 
+font.name.serif.x-western : "Liberation Sans"
 
 ### Proxy settings
-* Support the following proxies: None, Tor, JonDo, Custom (manual proxy entry)
-
-
-
-
-security_ssl-
-fopnt blacklist unterline-object
-
-fixe prefs
+* Supports the following proxies: None, Tor, JonDo, Custom (manual proxy settings)
