@@ -33,7 +33,7 @@ These settings should be always on in PA-mode. Only in very few cases, they migh
 * Prevents sending an identifying graphics hardware profile.
 * https://bugtracker.anonymous-proxy-servers.net/issues/1233 
 
-## Header normalization
+### Header normalization
 * https://bugtracker.anonymous-proxy-servers.net/issues/1232
 `Encoding : "gzip, deflate"`
 `User-Agent : "Mozilla/5.0 (X11; Linux i686; rv:38.0) Gecko/20100101 Firefox/38.0"`
