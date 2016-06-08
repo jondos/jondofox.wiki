@@ -10,17 +10,17 @@
 ## Config settings
 
 ### Disable SSL session identifier
-security.ssl.disable_session_identifiers : true (fixed)
+`security.ssl.disable_session_identifiers : true (fixed)`
 * Prevents the user to be recognized by the same (first or third-party) page on later visits using an already established SSL connection. 
 
 ### Prevent font recognition
-browser.display.use_document_fonts : 0
-font.blacklist.underline_offset : "" (fixed)
-font.name.sans-serif.x-western : "Liberation Sans" 
-font.name.serif.x-western : "Liberation Sans"
+`browser.display.use_document_fonts : 0`
+`font.blacklist.underline_offset : "" (fixed)`
+`font.name.sans-serif.x-western : "Liberation Sans" `
+`font.name.serif.x-western : "Liberation Sans"`
 
 ### Restrict tab session history
-browser.sessionhistory.max_entries : 2
-Prevents a website from recognizing how many pages a user has visited before in the current tab.
+`browser.sessionhistory.max_entries : 2`
+* Prevents a website from recognizing how many pages a user has visited before in the current tab.
 
 
