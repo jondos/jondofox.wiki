@@ -29,8 +29,9 @@
 ## Advanced security settings
 
 ### Prevent font recognition
-`browser.display.use_document_fonts : 0`
 `font.blacklist.underline_offset : "" (fixed)`
+* https://bugtracker.anonymous-proxy-servers.net/issues/1193
+`browser.display.use_document_fonts : 0`
 `font.name.sans-serif.x-western : "Liberation Sans" `
 `font.name.serif.x-western : "Liberation Sans"`
-* Prevents websites from gettign a font prodile.
+* Prevents websites from gettign a font profile.
