@@ -27,9 +27,9 @@ These settings should be always on in PA-mode. Only in very few cases, they migh
 * https://bugtracker.anonymous-proxy-servers.net/issues/1233
 
 ### Disable WebGL
+* https://bugtracker.anonymous-proxy-servers.net/issues/1233 
 `webgl.disabled : true`
 * Prevents sending an identifying graphics hardware profile.
-* https://bugtracker.anonymous-proxy-servers.net/issues/1233 
 
 ### Header normalization
 * https://bugtracker.anonymous-proxy-servers.net/issues/1232
