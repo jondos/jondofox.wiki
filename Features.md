@@ -25,4 +25,4 @@
 
 ### Disable WebGL
 `webgl.disabled : true`
-* Prevents from getting an identifying graphics profile of the users's browser and system
+* Prevents sending an identifying graphics hardware profile.
