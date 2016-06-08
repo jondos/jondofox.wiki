@@ -1,4 +1,6 @@
-FireGloves is not developed any more, but followd a very similar philosophy like our add-on:
+# FireGloves
+
+FireGloves is not developed any more, but followed a very similar philosophy like our add-on:
 
 http://www.plugins.de/plugin/firegloves-firefox/
 https://fingerprint.pet-portal.eu/
