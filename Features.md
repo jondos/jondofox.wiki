@@ -7,3 +7,11 @@
 
 ### Proxy settings
 * Support the following proxies: None, Tor, JonDo, Custom (manual proxy entry)
+
+
+
+
+security_ssl-
+fopnt blacklist unterline-object
+
+fixe prefs
