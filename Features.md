@@ -26,12 +26,21 @@
 * Prevents sending an identifying graphics hardware profile.
 * https://bugtracker.anonymous-proxy-servers.net/issues/1233 
 
+## Header normalization
+* https://bugtracker.anonymous-proxy-servers.net/issues/1232
+`Encoding : "gzip, deflate"`
+`User-Agent : "Mozilla/5.0 (X11; Linux i686; rv:38.0) Gecko/20100101 Firefox/38.0"`
+`Language : "en-US,en"`
+`Content Types : "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"`
+`do-not-track : 1`
+* Prevents websites from making a header profile.
+
 ## Advanced security settings
 
 ### Prevent font recognition
-`font.blacklist.underline_offset : "" (fixed)`
 * https://bugtracker.anonymous-proxy-servers.net/issues/1193
+`font.blacklist.underline_offset : "" (fixed)`
 `browser.display.use_document_fonts : 0`
 `font.name.sans-serif.x-western : "Liberation Sans" `
 `font.name.serif.x-western : "Liberation Sans"`
-* Prevents websites from gettign a font profile.
+* Prevents websites from getting a font profile.
