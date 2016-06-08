@@ -14,14 +14,17 @@
 ### Disable SSL session identifier
 `security.ssl.disable_session_identifiers : true (fixed)`
 * Prevents the user to be recognized by the same (first or third-party) page on later visits using an already established SSL connection. 
+* https://bugtracker.anonymous-proxy-servers.net/issues/1233
 
 ### Restrict tab session history
 `browser.sessionhistory.max_entries : 2`
 * Prevents a website from recognizing how many pages a user has visited before in the current tab.
+* https://bugtracker.anonymous-proxy-servers.net/issues/1233
 
 ### Disable WebGL
 `webgl.disabled : true`
 * Prevents sending an identifying graphics hardware profile.
+* https://bugtracker.anonymous-proxy-servers.net/issues/1233 
 
 ## Advanced security settings
 
@@ -30,3 +33,4 @@
 `font.blacklist.underline_offset : "" (fixed)`
 `font.name.sans-serif.x-western : "Liberation Sans" `
 `font.name.serif.x-western : "Liberation Sans"`
+* Prevents websites from gettign a font prodile.
