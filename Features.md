@@ -12,8 +12,6 @@
 * Supports the following proxies: None, Tor, JonDo, Custom (manual proxy settings)
 
 
-## Config settings
-
 ## Basic Security Settings
 
 These settings should be always on in PA-mode. Only in very few cases, they might have an influence on web site functionality.
