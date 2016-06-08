@@ -14,7 +14,9 @@
 
 ## Config settings
 
-## Basic Security Settings:
+## Basic Security Settings
+
+These settings should be always on in PA-mode. Only in very few cases, they might have an influence on web site functionality.
 
 ### Disable SSL session identifier
 `security.ssl.disable_session_identifiers : true (fixed)`
@@ -51,3 +53,5 @@ Advanced settings may lead to minor display problems on some web sites, but typi
 `font.name.sans-serif.x-western : "Liberation Sans" `
 `font.name.serif.x-western : "Liberation Sans"`
 * Prevents websites from getting a font profile.
+
+## 
