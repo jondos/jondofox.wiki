@@ -6,7 +6,7 @@
 ### Default mode and privacy-aware mode auto recognition
 * Activates all security features and proxy settings if at least one private tab is available.
 * Otherwise, the extension does nothing, and the normal (insecure) browser and user settings are restored.
-* Has option to always force private browsing mode for all tabs/windows, and therefore always activate the privacy-aware (JonDoFox) mode.
+* Has option to always force private browsing mode for all tabs/windows (what would always activate the privacy-aware (JonDoFox) mode).
 
 ### Proxy settings
 * Supports the following proxies: None, Tor, JonDo, Custom (manual proxy settings)
