@@ -4,8 +4,8 @@
 * All settings and functions of the add-on can be individually switched off using about:config settings starting with "extensions.jondofox.". Thereby, it is easy to help users display certain web pages that are not compatible with one or more of the settings or functions.
 * Browser-settings may be "hard-linked" to "extensions.jondofox."-settings. That means, the "extensions.jondofox."-setting has the very same name as the corresponding browser setting, e.g. "extensions.jondofox.font.blacklist.underline_offset" is hard-linked to "font.blacklist.underline_offset". **We call that "shadow preference" or short: "shadow pref"**
  If a "hard-linked" "extensions.jondofox."-setting is changed in PA-Mode, the corresponding setting is immediately altered to the new value of the "extensions.jondofox."-setting.
-* In PA-Mode, if the user changes just a hard-linked browser-setting but not the corresponding "extensions.jondofox."-setting, he must get a security warning. Moreover: The user shall NOT be able to change hard-linked settings that need a browser restart without changing the corresponding "extensions.jondofox."-setting. That restriction is valid both in PA-Mode AND in D-Mode!
-* The personal user settings of "hard-linked" config-settings from D-Mode are fully restored after leaving the "privacy-aware" mode. For this purpose, their values are stored in config-settings starting with "extensions.jondofox.restore." 
+* In PA-Mode, if the user changes just a browser pref but not the corresponding shadow pref, he must get a security warning. Moreover: The user shall NOT be able to change browser prefs that need a browser restart without changing the corresponding shadow pref. That restriction is valid both in PA-Mode AND in D-Mode!
+* The original browser prefs from D-Mode are fully restored after leaving the "privacy-aware" mode. For this purpose, their values are stored in config-settings starting with "extensions.jondofox.restore." 
 
 
 These principles where inspired by the following add-on:
