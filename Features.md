@@ -40,7 +40,9 @@
 `do-not-track : 1`
 * Prevents websites from making a header profile.
 
-## Advanced security settings
+## Advanced Security Settings
+
+Advanced settings may lead to minor display problems on some web sites, but typically they are not critical for the functionality.
 
 ### Prevent font recognition
 * https://bugtracker.anonymous-proxy-servers.net/issues/1193
