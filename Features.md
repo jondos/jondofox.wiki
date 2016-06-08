@@ -1,3 +1,6 @@
+NOTE: This add-on is still work-in-progress. We will add a lot of more features. The official release date for a stable version will be at the end of July, 2016.
+
+
 ## Major features
 
 ### Default mode and privacy-aware mode auto recognition
