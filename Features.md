@@ -23,4 +23,6 @@
 `browser.sessionhistory.max_entries : 2`
 * Prevents a website from recognizing how many pages a user has visited before in the current tab.
 
-
+### Disable WebGL
+`webgl.disabled : true`
+* Prevents from getting an identifying graphics profile of the users's browser and system
