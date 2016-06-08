@@ -10,4 +10,4 @@ NOTE: This add-on is still work-in-progress. We will add a lot of more features.
 
 [[Interaction with private mode]]
 
-[[Devel: Vorbilder]]
+[[Similar add-ons]]
