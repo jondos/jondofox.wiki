@@ -3,7 +3,7 @@
 ### Authentication ID protection
 * Prevents that 3rd party sites may use Basic Authentication headers to track a user over different website domains.
 
-### Default mode and privacy-aware mode auto switch
+### Default mode and privacy-aware mode auto recognition
 * Activates all security features and proxy settings if at least one private tab is available.
 * Otherwise, the extension does nothing, and the normal (insecure) browser and user settings are restored.
 * Has option to always force private browsing mode for all tabs/windows, and therefore always activate the privacy-aware (JonDoFox) mode.
