@@ -5,3 +5,5 @@ Its focus much more, however: It providers strong browser privacy and security, 
 [[Features]]
 
 [[Interaction with private mode]]
+
+[[Vorbilder]]
