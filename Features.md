@@ -1,6 +1,5 @@
 NOTE: This add-on is still work-in-progress. We will add a lot of more features. The official release date for a stable version will be at the end of July, 2016.
 
-
 ## Major features
 
 ### Default mode and privacy-aware mode auto recognition
@@ -39,9 +38,13 @@ These settings should be always on in PA-mode. Only in very few cases, they migh
 ### Header Standardization
 
 `Encoding : "gzip, deflate"`
+
 `User-Agent : "Mozilla/5.0 (X11; Linux i686; rv:38.0) Gecko/20100101 Firefox/38.0"`
+
 `Language : "en-US,en"`
+
 `Content-Type : "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"`
+
 `do-not-track : 1`
 * Prevents websites from making a header profile.
 * https://bugtracker.anonymous-proxy-servers.net/issues/1232
