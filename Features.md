@@ -55,8 +55,12 @@ Advanced settings may lead to minor display problems on some web sites, but typi
 
 ### Prevent font recognition
 `font.blacklist.underline_offset : "" (fixed)`
+
 `browser.display.use_document_fonts : 0`
+
 `font.name.sans-serif.x-western : "Liberation Sans" `
+
 `font.name.serif.x-western : "Liberation Sans"`
+
 * Prevents websites from getting a font profile.
 * https://bugtracker.anonymous-proxy-servers.net/issues/1193
