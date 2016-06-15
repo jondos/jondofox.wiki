@@ -6,7 +6,7 @@ NOTE: This add-on is still work-in-progress. We will add a lot of more features.
 ### Default mode and privacy-aware mode auto recognition
 * Activates all security features and proxy settings if at least one private tab is available (privacy-aware mode, "PA-mode").
 * Otherwise, the extension does nothing (except for preferences that would require a restart = "fixed prefs"), and the normal (possibly insecure) browser and user settings are restored (default mode).
-* Has option to always force private browsing mode for all tabs/windows (what would always activate the privacy-aware (JonDoFox) mode).
+* Has option to always force private browsing mode for all tabs/windows (what would always activate the PA-mode).
 * https://bugtracker.anonymous-proxy-servers.net/issues/1196
 
 ### Proxy settings
