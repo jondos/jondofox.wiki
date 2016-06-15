@@ -11,3 +11,5 @@ NOTE: This add-on is still work-in-progress. We will add a lot of more features.
 [[Interaction with private mode]]
 
 [[Similar add-ons]]
+
+[[Technological Ideas]]
