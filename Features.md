@@ -41,7 +41,7 @@ These settings should be always on in PA-mode. Only in very few cases, they migh
 `Encoding : "gzip, deflate"`
 `User-Agent : "Mozilla/5.0 (X11; Linux i686; rv:38.0) Gecko/20100101 Firefox/38.0"`
 `Language : "en-US,en"`
-`Content Types : "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"`
+`Content-Type : "text/html,application/xhtml+xml,application/xml;q=0.9,*/*;q=0.8"`
 `do-not-track : 1`
 * Prevents websites from making a header profile.
 * https://bugtracker.anonymous-proxy-servers.net/issues/1232
