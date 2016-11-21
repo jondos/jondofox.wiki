@@ -4,7 +4,7 @@ Its focus much more, however: It provides strong browser privacy and security, e
 
 The add-on is free of charge under the Mozilla Public License.
 
-NOTE: This add-on is still work-in-progress. We will add a lot of more features. The official release date for a stable version will be at the end of July, 2016.
+NOTE: This add-on is still work-in-progress. We will add a lot of more features. The official release date for a stable version will be at the end of 2016.
 
 [[Features]]
 
