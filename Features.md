@@ -1,4 +1,6 @@
-NOTE: This add-on is still work-in-progress. We will add a lot of more features. The official release date for a stable version will be at the end of July, 2016.
+NOTE: This add-on is still work-in-progress. We will add a lot of more features. The official release date for a stable version will be at the end of 2016.
+
+Every feature of the add-on may be individually switched off. So if a setting causes problems for you, you may tell us and skip it until we find a more compatible solution.
 
 ## Major features
 
@@ -64,3 +66,7 @@ Advanced settings may lead to minor display problems on some web sites, but typi
 
 * Prevents websites from getting a font profile.
 * https://bugtracker.anonymous-proxy-servers.net/issues/1193
+
+### Cache-Protection (e-tags)
+Cleans the cache for third-party sites. Prevents etags to be used as third-party tracking.
+Control setting: extensions.jondofox.protect_cache_etags 
